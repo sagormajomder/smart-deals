@@ -1,5 +1,6 @@
 import { createBrowserRouter } from 'react-router';
 import RootLayout from '../layouts/RootLayout';
+import ForgetPasswordPage from '../pages/ForgetPasswordPage';
 import HomePage from '../pages/HomePage';
 import LoginPage from '../pages/LoginPage';
 import RegisterPage from '../pages/RegisterPage';
@@ -20,6 +21,10 @@ const router = createBrowserRouter([
       {
         path: 'auth/login',
         element: <LoginPage />,
+      },
+      {
+        path: 'auth/forget-password',
+        element: <ForgetPasswordPage />,
       },
     ],
   },
